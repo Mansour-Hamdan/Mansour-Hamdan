@@ -14,7 +14,7 @@
 
 ### 🎓 About me
 
-- 📚 Bachelor's in Data Science, expected graduation **June 2027**
+- 📚 Bachelor's in Data Science
 - 🔍 Studying **database systems, data visualization, machine learning, business intelligence and social web analytics**
 - 🧠 Outside of class I like building small projects that combine data with real-world problems
 - 🌱 Currently strengthening my skills in data analysis and ML, with an eye on co-op and internship opportunities
