@@ -33,9 +33,7 @@
 
 ### 🛠️ Tech stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,jupyter,pytorch,tensorflow,git,github,vscode,linux&theme=dark" />
-</p>
+
 
 ### 📫 Get in touch
 
