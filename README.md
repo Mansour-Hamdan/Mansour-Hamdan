@@ -23,10 +23,14 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mansour-Hamdan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+      <a href="https://github.com/Mansour-Hamdan">
+        <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Mansour-Hamdan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+      </a>
     </td>
     <td align="center" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mansour-Hamdan&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+      <a href="https://github.com/Mansour-Hamdan">
+        <img height="180" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Mansour-Hamdan&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+      </a>
     </td>
   </tr>
 </table>
@@ -34,7 +38,7 @@
 ### 🛠️ Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,jupyter,pytorch,tensorflow,git,github,vscode,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,jupyter,tensorflow,git,github,vscode,linux&theme=dark" />
 </p>
 
 ### 📫 Get in touch
