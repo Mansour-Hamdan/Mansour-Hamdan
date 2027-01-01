@@ -41,7 +41,6 @@
 ### 📫 Get in touch
 
 - 📧 mansouralmistadi@gmail.com
-- 💼 Open to co-op and internship opportunities in data and software
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Mansour-Hamdan&label=Profile+views&color=0e75b6&style=flat-square" alt="Profile views"/>
