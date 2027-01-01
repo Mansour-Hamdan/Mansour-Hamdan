@@ -20,16 +20,16 @@
 
 ---
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mansour-Hamdan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-    </td>
-    <td align="center" width="50%">
-      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mansour-Hamdan&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=Mansour-Hamdan&show_icons=true&hide_border=true&bg_color=00000000&title_color=bf6fe8&icon_color=bf6fe8&text_color=c9d1d9" alt="GitHub Stats"/>
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Mansour-Hamdan&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=bf6fe8&text_color=c9d1d9" alt="Top Languages"/>
+</p>
+
+<h3 align="center">🛠️ Tech stack</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,postgres,mysql,sqlite,tensorflow,git,github,vscode,linux&theme=dark" alt="Tech stack"/>
+</p>
 
 
 ### 🛠️ Tech stack
