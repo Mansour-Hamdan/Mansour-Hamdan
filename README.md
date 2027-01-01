@@ -20,6 +20,16 @@
 
 ---
 
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img height="180" src="https://github-readme-stats.vercel.app/api?username=Mansour-Hamdan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+    </td>
+    <td align="center" width="50%">
+      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mansour-Hamdan&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+    </td>
+  </tr>
+</table>
 
 
 ### 🛠️ Tech stack
